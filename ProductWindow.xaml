@@ -1,0 +1,105 @@
+﻿<Window x:Class="EXAM.ProductWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EXAM"
+        mc:Ignorable="d" Style="{StaticResource Windows}"
+        Title="Товары" Height="800" Width="1200">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="150"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+        
+        <TextBlock
+            Name="UserFullName" Grid.Row="0"
+            VerticalAlignment="Top"
+            HorizontalAlignment="Right"
+            Margin="20 10"/>
+
+        <ScrollViewer Grid.Row="1">
+
+            <ItemsControl x:Name="ProductList">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+
+                        <Border Margin="10" Background="{Binding CardBackGround}"
+                                Tag="{Binding Id}"
+                                MouseDown="Border_MouseDown">
+                            <Grid>
+
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <Border Height="80" Width="80" Grid.Column="0">
+                                    <Image Source="{Binding Photo}"/>
+                                </Border>
+
+
+                                <StackPanel Grid.Column="1">
+                                    <TextBlock FontWeight="SemiBold">
+                                        <Run Text="{Binding Category.Name}"/>
+                                        <Run Text=" | "/>
+                                        <Run Text="{Binding Name}"/>
+                                    </TextBlock>
+
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Описание: "/>
+                                        <TextBlock Text="{Binding Discription}"
+                                                   TextWrapping="Wrap"/>
+                                    </StackPanel>
+
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Поставщик: "/>
+                                        <TextBlock Text="{Binding Provider.Name}"/>
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Производитель: "/>
+                                        <TextBlock Text="{Binding Producer.Name}"/>
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Цена: "/>
+                                        <TextBlock Text="{Binding NewPrice, StringFormat=C2}"/>
+                                        <TextBlock Text=" "/>
+                                        <TextBlock Text="{Binding OldPrice, StringFormat=C2}"
+                                                   Foreground="Red" TextDecorations="Strikethrough"/>
+                                    </StackPanel>
+                                    
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Единица измерения: "/>
+                                        <TextBlock Text="{Binding Unit.Name}"/>
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Количество на складе: "/>
+                                        <TextBlock Text="{Binding AmountInStock}"/>
+                                    </StackPanel>
+
+                                </StackPanel>
+                                <Border Grid.Column="2">
+                                    <TextBlock Text="{Binding Discount}"/>
+                                </Border>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+            
+        </ScrollViewer>
+
+        <Button
+            Name="LogOutButton"
+            Content="Выйти"
+            Grid.Row="2"
+            VerticalAlignment="Center"
+            HorizontalAlignment="Left"
+            Margin="20  0"
+            Click="LogOutButton_Click"/>        
+
+    </Grid>
+</Window>

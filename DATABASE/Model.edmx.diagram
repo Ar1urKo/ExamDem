@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6f5b1372c34c453488360865a23b99a7" Name="Diagram1">
+        <EntityTypeShape EntityType="ExamenForMatModel.Category" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.Order" Width="1.5" PointX="3" PointY="15.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.OrderStatus" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.PickUpPoint" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.Producer" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.ProductInOrder" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.Provider" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.Role" Width="1.5" PointX="1.5" PointY="21.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.Unit" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ExamenForMatModel.User" Width="1.5" PointX="0.75" PointY="18.375" IsExpanded="true" />
+        <AssociationConnector Association="ExamenForMatModel.FK__Product__Categor__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__Order__PickUpPoi__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__Order__StatusId__4BAC3F29" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__Order__UserId__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__ProductIn__Order__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__Product__Produce__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__Product__Provide__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__Product__UnitId__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__ProductIn__Produ__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="ExamenForMatModel.FK__User__RoleId__534D60F1" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
